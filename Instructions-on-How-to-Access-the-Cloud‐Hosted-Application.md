@@ -48,6 +48,7 @@ Once you have successfully logged in, you can access additional features:
 #### Session Management
 - After successful login, your session remains valid for **1 hour**
 - You will need to log in again after the session expires
+- **Important**: Do not use incognito/private browsing mode as it may cause issues with session management
 
 ## Quick Access URLs
 - **Home Page**: `https://my-recipe-app-ushan.netlify.app`

@@ -1,5 +1,3 @@
-# Instructions on How to Access the Cloud-Hosted Application
-
 ## Application URL
 The Recipe App is hosted at: **https://my-recipe-app-ushan.netlify.app**
 
